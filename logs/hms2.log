@@ -1,0 +1,67 @@
+2025-12-13T13:17:34.011+05:30  INFO 11472 --- [hms3] [restartedMain] com.codegnan.HmsApplication              : Starting HmsApplication using Java 21.0.5 with PID 11472 (F:\JFS30&32STS\hms3\target\classes started by codeg in F:\JFS30&32STS\hms3)
+2025-12-13T13:17:34.016+05:30 DEBUG 11472 --- [hms3] [restartedMain] com.codegnan.HmsApplication              : Running with Spring Boot v4.0.0, Spring v7.0.1
+2025-12-13T13:17:34.017+05:30  INFO 11472 --- [hms3] [restartedMain] com.codegnan.HmsApplication              : No active profile set, falling back to 1 default profile: "default"
+2025-12-13T13:17:34.092+05:30  INFO 11472 --- [hms3] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-13T13:17:34.093+05:30  INFO 11472 --- [hms3] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-13T13:17:35.181+05:30  INFO 11472 --- [hms3] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-13T13:17:35.263+05:30  INFO 11472 --- [hms3] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 65 ms. Found 4 JPA repository interfaces.
+2025-12-13T13:17:35.871+05:30  INFO 11472 --- [hms3] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8085 (http)
+2025-12-13T13:17:35.894+05:30  INFO 11472 --- [hms3] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-13T13:17:35.895+05:30  INFO 11472 --- [hms3] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-13T13:17:35.961+05:30  INFO 11472 --- [hms3] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1867 ms
+2025-12-13T13:17:36.172+05:30  INFO 11472 --- [hms3] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-13T13:17:36.254+05:30  INFO 11472 --- [hms3] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2025-12-13T13:17:36.896+05:30  INFO 11472 --- [hms3] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-13T13:17:36.944+05:30  INFO 11472 --- [hms3] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-13T13:17:37.938+05:30  INFO 11472 --- [hms3] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2411292e
+2025-12-13T13:17:37.942+05:30  INFO 11472 --- [hms3] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-13T13:17:38.134+05:30  INFO 11472 --- [hms3] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/hms3?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: hms3/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-13T13:17:39.777+05:30  INFO 11472 --- [hms3] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-13T13:17:40.473+05:30  INFO 11472 --- [hms3] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-13T13:17:40.592+05:30  INFO 11472 --- [hms3] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-13T13:17:41.162+05:30  WARN 11472 --- [hms3] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-13T13:17:41.815+05:30  INFO 11472 --- [hms3] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8085 (http) with context path '/'
+2025-12-13T13:17:41.823+05:30  INFO 11472 --- [hms3] [restartedMain] com.codegnan.HmsApplication              : Started HmsApplication in 8.367 seconds (process running for 15.902)
+2025-12-13T13:18:14.119+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-13T13:18:14.120+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-13T13:18:14.123+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-12-13T13:18:15.699+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-9] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 1063 ms
+2025-12-13T13:18:41.771+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-10] c.codegnan.controller.DoctorController   : POST /doctors
+2025-12-13T13:18:41.791+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-10] com.codegnan.service.DoctorServiceImpl   : Hiring new doctor
+2025-12-13T13:18:41.882+05:30 DEBUG 11472 --- [hms3] [http-nio-8085-exec-10] com.codegnan.service.DoctorServiceImpl   : Doctor created with ID 1
+2025-12-13T13:18:41.938+05:30 DEBUG 11472 --- [hms3] [http-nio-8085-exec-10] c.codegnan.controller.DoctorController   : Doctor created with ID 1
+2025-12-13T13:19:52.025+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-6] c.codegnan.controller.DoctorController   : GET /doctors
+2025-12-13T13:19:52.026+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-6] com.codegnan.service.DoctorServiceImpl   : Fetching all doctors
+2025-12-13T13:19:52.338+05:30 DEBUG 11472 --- [hms3] [http-nio-8085-exec-6] com.codegnan.service.DoctorServiceImpl   : Total doctors found: 1
+2025-12-13T13:20:08.761+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-8] c.codegnan.controller.DoctorController   : GET /doctors/2
+2025-12-13T13:20:08.762+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-8] com.codegnan.service.DoctorServiceImpl   : Fetching doctor with ID 2
+2025-12-13T13:20:08.793+05:30  WARN 11472 --- [hms3] [http-nio-8085-exec-8] com.codegnan.service.DoctorServiceImpl   : Doctor not found with ID 2
+2025-12-13T13:20:08.802+05:30  WARN 11472 --- [hms3] [http-nio-8085-exec-8] c.c.exceptions.GlobalExceptionHandler    : Doctor not found: Doctor ID 2 not found
+2025-12-13T13:20:08.810+05:30  WARN 11472 --- [hms3] [http-nio-8085-exec-8] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.codegnan.exceptions.InvalidDoctorIdException: Doctor ID 2 not found]
+2025-12-13T13:22:35.843+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-9] c.codegnan.controller.DoctorController   : PUT /doctors/1
+2025-12-13T13:22:35.844+05:30  WARN 11472 --- [hms3] [http-nio-8085-exec-9] c.codegnan.controller.DoctorController   : Doctor ID mismatch: path=1, body=null
+2025-12-13T13:22:35.860+05:30  WARN 11472 --- [hms3] [http-nio-8085-exec-9] c.c.exceptions.GlobalExceptionHandler    : Doctor not found: Doctor ID in path and body must match
+2025-12-13T13:22:35.866+05:30  WARN 11472 --- [hms3] [http-nio-8085-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.codegnan.exceptions.InvalidDoctorIdException: Doctor ID in path and body must match]
+2025-12-13T13:22:57.194+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-10] c.codegnan.controller.DoctorController   : PUT /doctors/1
+2025-12-13T13:22:57.197+05:30  INFO 11472 --- [hms3] [http-nio-8085-exec-10] com.codegnan.service.DoctorServiceImpl   : Updating doctor with ID 1
+2025-12-13T13:22:57.204+05:30 DEBUG 11472 --- [hms3] [http-nio-8085-exec-10] com.codegnan.service.DoctorServiceImpl   : Doctor updated successfully with ID 1
+2025-12-13T13:33:56.681+05:30  WARN 11472 --- [hms3] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m48s470ms392µs800ns).
+2025-12-13T17:33:58.849+05:30  WARN 11472 --- [hms3] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m22s298ms577µs600ns).
+2025-12-13T17:54:26.330+05:30  WARN 11472 --- [hms3] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m23s341ms651µs300ns).
+2025-12-13T17:55:14.028+05:30  INFO 11472 --- [hms3] [RMI TCP Connection(287)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-12-13T17:55:14.120+05:30  INFO 11472 --- [hms3] [RMI TCP Connection(287)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-13T17:55:14.162+05:30  INFO 11472 --- [hms3] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-13T17:55:14.223+05:30  INFO 11472 --- [hms3] [RMI TCP Connection(287)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-13T17:55:14.271+05:30  INFO 11472 --- [hms3] [RMI TCP Connection(287)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-13T17:55:14.288+05:30  INFO 11472 --- [hms3] [RMI TCP Connection(287)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
